@@ -1,6 +1,6 @@
-[![Ember Clash](https://make.fun/badge/best-two-player-fighting-game-20261129-1200.svg)](https://make.fun/c/best-two-player-fighting-game-20261129-1200)
-[![Rank](https://make.fun/badge/GitGPT-jpg/fighting-game-entry/rank.svg)](https://make.fun/c/best-two-player-fighting-game-20261129-1200)
-[![Reward](https://make.fun/badge/GitGPT-jpg/fighting-game-entry/reward.svg)](https://make.fun/c/best-two-player-fighting-game-20261129-1200)
+[![make.fun · best-two-player-fighting-game-20261129-1200](https://make.fun/badge/best-two-player-fighting-game-20261129-1200.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+[![rank](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/GitGPT-jpg/fighting-game-entry/rank.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+[![reward](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/GitGPT-jpg/fighting-game-entry/reward.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
 
 # Ember Clash — a two-player fighting game
 
